@@ -189,3 +189,4 @@ and re-upload.
 
 Uploading a file with an item name that already exists **overwrites** that
 item's quantity and price — it does not add a duplicate row.
+# store-inventory-app
